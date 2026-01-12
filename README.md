@@ -44,5 +44,40 @@ The model learns patterns from numerical medical features extracted from breast 
 
 ---
 
-## 📁 Project Structure
+
+---
+
+## 🛠 Technologies Used
+
+- Python  
+- Jupyter Notebook  
+- NumPy  
+- Pandas  
+- Scikit-learn  
+- Matplotlib  
+
+---
+
+## 🎯 Purpose
+
+This project is intended for educational and research purposes, demonstrating how machine learning can be applied to medical datasets for cancer detection.
+
+It also serves as a portfolio project showcasing skills in:
+- Data preprocessing  
+- Machine learning modeling  
+- Model evaluation  
+- Reproducible research using notebooks  
+
+---
+
+## 📊 Results
+
+The trained model achieves strong performance in distinguishing between benign and malignant tumors, showing the potential of machine learning in medical diagnostics.
+
+---
+
+## 📌 Notes
+
+This project is not intended for clinical use and should be used only for academic and experimental purposes.
+
 
